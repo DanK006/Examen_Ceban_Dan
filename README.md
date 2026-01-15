@@ -1,4 +1,4 @@
-# Proiect Examen
+#Examen
 
 Ceban Dan  
 Bilet: Nr. 20  
